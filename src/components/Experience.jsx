@@ -26,9 +26,9 @@ export default function Experience() {
                   </h3>
                   <p className="text-mint-400 mt-1">{job.company}</p>
                 </div>
-                <span className="font-mono text-xs text-paper-500 border border-ink-border rounded-full px-3 py-1.5 shrink-0">
+                {/* <span className="font-mono text-xs text-paper-500 border border-ink-border rounded-full px-3 py-1.5 shrink-0">
                   {job.period}
-                </span>
+                </span> */}
               </div>
 
               <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3">

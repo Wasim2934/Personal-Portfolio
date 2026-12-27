@@ -133,9 +133,9 @@ export const skills = {
 export const experience = [
   {
     id: "grayphite",
-    company: "CodSoft — Internship Program 2025",
+    company: "CodSoft — Internship",
     role: "Full Stack Developer Intern",
-    period: "Dec 2025 — Jan 2026",
+    // period: "Dec 2024 — Jan 2025",
     points: [
       "Worked as a Front-End Developer Intern focusing on modern web technologies and responsive UI development.",
       "Developed and maintained responsive web pages using HTML, CSS, JavaScript, Tailwind CSS, React.js, and Next.js.",
